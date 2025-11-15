@@ -1,0 +1,18 @@
+.acciones-section {
+  min-height: 60vh;
+  padding: var(--spacing-3xl) var(--spacing-xl);
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+.acciones-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .acciones-section {
+    padding: var(--spacing-2xl) var(--spacing-lg);
+  }
+}
+

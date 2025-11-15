@@ -1,0 +1,230 @@
+.testimonials-section {
+  background: 
+    linear-gradient(180deg, #0a0a0a 0%, #000000 50%, #0f0f0f 100%),
+    radial-gradient(ellipse at 50% 50%, rgba(0, 206, 209, 0.06) 0%, transparent 70%);
+  padding: 6rem var(--spacing-xl);
+  position: relative;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+}
+
+.testimonials-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 206, 209, 0.015) 2px,
+      rgba(0, 206, 209, 0.015) 4px
+    );
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.testimonials-section::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 206, 209, 0.3) 20%,
+    rgba(0, 206, 209, 0.3) 80%,
+    transparent
+  );
+  transform: translateY(-50%);
+}
+
+.testimonials-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.testimonials-title {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  text-align: center;
+  margin-bottom: var(--spacing-3xl);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-widest);
+  font-family: var(--font-family-primary);
+  line-height: var(--line-height-tight);
+}
+
+.testimonials-carousel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.carousel-arrow {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: var(--border-width-medium) solid rgba(255, 255, 255, 0.2);
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.carousel-arrow:hover {
+  background: rgba(0, 206, 209, 0.3);
+  border-color: var(--color-primary);
+  transform: scale(1.1);
+}
+
+.testimonials-carousel {
+  display: flex;
+  gap: var(--spacing-xl);
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  flex: 1;
+  padding: var(--spacing-md) 0;
+}
+
+.testimonials-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .testimonials-section {
+    padding: 5rem var(--spacing-lg);
+    min-height: auto;
+  }
+  
+  .testimonials-carousel-wrapper {
+    gap: var(--spacing-sm);
+  }
+  
+  .carousel-arrow {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .carousel-arrow svg {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .testimonials-carousel {
+    gap: var(--spacing-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 4rem var(--spacing-md);
+    min-height: auto;
+  }
+  
+  .testimonials-title {
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-2xl);
+  }
+  
+  .testimonials-carousel-wrapper {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  
+  .carousel-arrow {
+    width: 45px;
+    height: 45px;
+    position: relative;
+    align-self: center;
+  }
+  
+  .carousel-arrow-left {
+    order: 2;
+  }
+  
+  .carousel-arrow-right {
+    order: 3;
+  }
+  
+  .testimonials-carousel {
+    order: 1;
+    width: 100%;
+    gap: var(--spacing-md);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding: var(--spacing-md);
+  }
+  
+  .testimonials-carousel > * {
+    scroll-snap-align: center;
+    flex: 0 0 85%;
+    max-width: 85%;
+  }
+}
+
+@media (max-width: 640px) {
+  .testimonials-section {
+    padding: 3rem var(--spacing-sm);
+  }
+  
+  .testimonials-title {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--spacing-xl);
+  }
+  
+  .testimonials-carousel {
+    gap: var(--spacing-sm);
+  }
+  
+  .testimonials-carousel > * {
+    flex: 0 0 90%;
+    max-width: 90%;
+  }
+  
+  .carousel-arrow {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .carousel-arrow svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonials-section {
+    padding: 2.5rem 1rem;
+  }
+  
+  .testimonials-title {
+    font-size: var(--font-size-xl);
+  }
+  
+  .testimonials-carousel > * {
+    flex: 0 0 95%;
+    max-width: 95%;
+  }
+}
+

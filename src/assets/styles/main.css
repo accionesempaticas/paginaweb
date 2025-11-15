@@ -1,0 +1,44 @@
+/**
+ * Archivo principal de estilos
+ * Importa todos los estilos organizados por módulos
+ */
+
+/* ============================================
+   BASE - Estilos base y reset
+   ============================================ */
+@import './base/_reset.css';
+@import './base/_variables.css';
+@import './base/_typography.css';
+
+/* ============================================
+   LAYOUT - Estructura de la página
+   ============================================ */
+@import './layout/_header.css';
+@import './layout/_footer.css';
+
+/* ============================================
+   SECTIONS - Estilos por sección
+   ============================================ */
+@import './sections/_home.css';
+
+/* Estilos básicos para componentes */
+@import '../../components/ui/Icon.css';
+@import '../../components/ui/ReadMore.css';
+@import '../../components/ui/GradientArrow.css';
+@import '../../components/ui/SocialMediaIcons.css';
+
+/* Componentes de secciones - Home */
+@import '../../components/sections/home/SectionTitle.css';
+@import '../../components/sections/home/TextBlock.css';
+@import '../../components/sections/home/ValueCard.css';
+@import '../../components/sections/home/ProcessCard.css';
+@import '../../components/sections/home/TestimonialCard.css';
+@import '../../components/sections/home/TestimonialsCarousel.css';
+@import '../../components/sections/home/SuccessCaseCard.css';
+
+/* Componentes de secciones - Otras secciones */
+@import '../../components/sections/consultorias/ConsultoriasSection.css';
+@import '../../components/sections/academy/EmpaticAcademySection.css';
+@import '../../components/sections/acciones/AccionesEmpaticasSection.css';
+@import '../../components/sections/novedades/NovedadesSection.css';
+@import '../../components/sections/tienda/TiendaEmpaticaSection.css';

@@ -1,0 +1,38 @@
+.app-card {
+  border-radius: var(--border-radius-lg);
+  transition: all var(--transition-base);
+  font-family: var(--font-family-primary);
+}
+
+.app-card--default {
+  background: var(--color-bg-card);
+  border: var(--border-width-thin) solid rgba(255, 255, 255, 0.1);
+}
+
+.app-card--bordered {
+  background: var(--color-bg-card);
+  border: var(--border-width-medium) solid var(--color-primary);
+}
+
+.app-card--elevated {
+  background: var(--color-bg-card);
+  box-shadow: var(--shadow-lg);
+  border: none;
+}
+
+.app-card--glass {
+  background: var(--color-bg-secondary);
+  backdrop-filter: blur(10px);
+  border: var(--border-width-thin) solid rgba(255, 255, 255, 0.1);
+}
+
+.app-card--hoverable {
+  cursor: pointer;
+}
+
+.app-card--hoverable:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(0, 206, 209, 0.3);
+}
+

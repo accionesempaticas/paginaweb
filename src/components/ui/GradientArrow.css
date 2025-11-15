@@ -1,0 +1,70 @@
+.gradient-arrow-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 2rem auto;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  position: relative;
+  outline: none;
+}
+
+.gradient-arrow-container:focus {
+  outline: 2px solid #00CED1;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.gradient-arrow-container:hover,
+.gradient-arrow-container:focus {
+  transform: scale(1.05) translateY(-5px);
+  opacity: 0.9;
+}
+
+.gradient-arrow-container:active {
+  transform: scale(1.02) translateY(-2px);
+}
+
+.gradient-arrow-container.animated {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+.gradient-arrow {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: filter 0.3s ease;
+}
+
+.gradient-arrow.hovered {
+  filter: brightness(1.2);
+}
+
+.arrow-path {
+  transition: transform 0.3s ease;
+}
+
+.gradient-arrow-container:hover .arrow-path {
+  transform: translateX(10px);
+}
+
+@media (max-width: 768px) {
+  .gradient-arrow-container {
+    max-width: 100%;
+    padding: 0 1rem;
+    margin: 1.5rem auto;
+  }
+  
+  .gradient-arrow {
+    max-height: 80px;
+  }
+}
+
